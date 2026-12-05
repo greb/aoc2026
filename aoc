@@ -25,7 +25,7 @@ def download_input(day):
     cookies = {'session': session_token}
 
     headers = {}
-    headers['User-Agent'] = ('https://github.com/greb/aoc2023 '
+    headers['User-Agent'] = ('https://github.com/greb/aoc2026 '
                             'contact: reddit.com/u/BoringEntropist')
 
     with requests.get(input_url, cookies=cookies, headers=headers) as resp:
